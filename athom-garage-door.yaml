@@ -74,6 +74,7 @@ api:
 
 ota:
   - platform: esphome
+    encryption:
 
 logger:
   baud_rate: 9600  # 0 Enables logging, but disables serial-port logging to free CPU and memory
